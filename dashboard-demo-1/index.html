@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Analytics | HERE AND NOW AI</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Shell -->
+        <aside class="sidebar">
+            <div class="brand-box">
+                <img id="logo" src="" alt="HERE AND NOW AI">
+                <h2 id="org-name"></h2>
+            </div>
+            
+            <nav class="side-nav">
+                <div class="nav-item active">📊 Dashboard</div>
+                <div class="nav-item">📁 My Files</div>
+                <div class="nav-item">⚙️ Settings</div>
+            </nav>
+
+            <div class="upload-section">
+                <label for="csv-upload" class="upload-btn">Upload CSV</label>
+                <input type="file" id="csv-upload" accept=".csv" hidden>
+            </div>
+
+            <div class="slogan-footer">
+                <p id="slogan-text"></p>
+            </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <main class="main-content">
+            <header class="top-bar">
+                <h1 id="page-title">Instant Data Profiler</h1>
+                <div class="user-profile">Admin Member</div>
+            </header>
+
+            <!-- Landing / Empty State -->
+            <div id="empty-state" class="empty-state">
+                <div class="pulse-circle">↑</div>
+                <h3>Waiting for data...</h3>
+                <p>Upload a CSV file to generate your AI-powered insights.</p>
+            </div>
+
+            <!-- KPI Row -->
+            <section id="kpi-row" class="kpi-grid" style="display: none;"></section>
+
+            <!-- Insights Grid -->
+            <section id="insights-grid" class="insights-grid" style="display: none;">
+                <!-- Dynamically generated charts go here -->
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
